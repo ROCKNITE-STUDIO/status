@@ -1,7 +1,7 @@
 url: https://api.rocknite-studio.com/status
-status: up
-code: 200
-responseTime: 339
-lastUpdated: 2026-12-11T11:58:26.283Z
+status: down
+code: 530
+responseTime: 37
+lastUpdated: 2026-12-12T03:30:52.298Z
 startTime: 2026-10-02T20:43:16.631Z
 generator: Upptime <https://github.com/upptime/upptime>
