@@ -228,11 +228,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/nodes.rocknite-studio.com.ico",
     "slug": "rocknite-online-nodes",
     "status": "up",
-    "uptime": "98.90%",
+    "uptime": "98.91%",
     "uptimeDay": "63.61%",
     "uptimeWeek": "94.80%",
     "uptimeMonth": "98.80%",
-    "uptimeYear": "98.90%",
+    "uptimeYear": "98.91%",
     "time": 487,
     "timeDay": 205,
     "timeWeek": 404,
@@ -250,11 +250,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/mc.rocknite-studio.com.ico",
     "slug": "minecraft-mc",
     "status": "down",
-    "uptime": "98.91%",
-    "uptimeDay": "63.60%",
-    "uptimeWeek": "94.80%",
-    "uptimeMonth": "98.80%",
-    "uptimeYear": "98.91%",
+    "uptime": "98.88%",
+    "uptimeDay": "61.47%",
+    "uptimeWeek": "94.50%",
+    "uptimeMonth": "98.73%",
+    "uptimeYear": "98.88%",
     "time": 515,
     "timeDay": 204,
     "timeWeek": 428,
@@ -263,7 +263,7 @@
     "dailyMinutesDown": {
       "2026-10-23": 198,
       "2026-11-11": 390,
-      "2026-12-12": 524
+      "2026-12-12": 555
     }
   }
 ]
